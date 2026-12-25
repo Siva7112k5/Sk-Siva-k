@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siva K — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@1,500&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed full-viewport scrolling animation canvas -->
+  <div class="canvas-backdrop" aria-hidden="true">
+    <canvas id="frame-canvas"></canvas>
+    <div class="canvas-vignette"></div>
+  </div>
+
+  <!-- Portfolio content layered directly over the scrolling animation -->
+  <main class="page-content">
+    <!-- SECTION 1: HERO -->
+    <section class="hero-section" id="home">
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <span class="role-accent">FULL STACK DEVELOPER</span>
+          <span class="role-sub">BSC COMPUTER SCIENCE</span>
+        </div>
+        <div class="top-bar-right">
+          <span>AVAILABLE FOR FREELANCE</span>
+          <span class="sparkle" aria-hidden="true">✦</span>
+        </div>
+      </header>
+
+      <div class="hero-display-title" aria-hidden="true">PORTFOLIO</div>
+
+      <div class="hero-grid">
+        <div class="hero-left">
+          <p class="hero-greeting">Hello, it's me</p>
+          <h1 class="hero-name">SIVA K</h1>
+          <p class="hero-subtitle">
+            FULL STACK DEVELOPER &amp;<br />ZOHO CREATOR SPECIALIST
+          </p>
+          <p class="hero-bio">
+            BSc Computer Science student at S.T. Hindu College, Nagercoil.
+            Certified in Full Stack Java Development with expertise in Flask,
+            Python, and modern web technologies. Creator of Triowise — a
+            multi-vendor e-commerce marketplace.
+          </p>
+          <div class="hero-actions">
+            <a href="images/Siva.pdf" download="Siva_K_Resume.pdf" class="hero-availability">
+              <span class="avail-icon" aria-hidden="true">↓</span>
+              <span>DOWNLOAD CV</span>
+            </a>
+            <a href="#portfolio" class="hero-availability secondary-link">
+              <span class="avail-icon" aria-hidden="true">→</span>
+              <span>EXPLORE PROJECTS</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-center-spacer" aria-hidden="true"></div>
+
+        <div class="hero-right">
+          <div class="hero-callout">
+            <span class="callout-badge" aria-hidden="true">✦</span>
+            <p>Building scalable<br />web, Java &amp; Zoho<br />Creator solutions.</p>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">6+</span>
+              <span class="stat-label">FEATURED<br />PROJECTS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">CORE<br />DOMAINS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">2026</span>
+              <span class="stat-label">BSC CS<br />GRADUATE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SELECTED PROJECTS -->
+    <section class="projects-section" id="portfolio">
+      <div class="section-header">
+        <h2 class="section-title">SELECTED PROJECTS</h2>
+        <a href="https://github.com/Siva7112k5?tab=repositories" target="_blank" rel="noreferrer" class="section-link">
+          <span>VIEW GITHUB REPOS</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 01 -->
+        <a href="https://projecttriowise.vercel.app/" target="_blank" rel="noreferrer" class="project-card">
+          <div class="project-preview preview-triowise">
+            <div class="preview-nav">
+              <span>TRIOWISE</span>
+              <span>FLASK · SQLALCHEMY</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-copy">
+                <span class="preview-brand">TRIOWISE</span>
+                <span class="preview-sub">MARKETPLACE</span>
+                <span class="preview-tiny">MULTI-VENDOR E-COMMERCE</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">01</span>
+            <div class="project-info">
+              <h3>TRIOWISE MARKETPLACE</h3>
+              <p>FLASK · PYTHON · SQLALCHEMY</p>
+            </div>
+            <span class="project-arrow">→</span>
+          </div>
+        </a>
+
+        <!-- Project 02 -->
+        <a href="#portfolio" class="project-card">
+          <div class="project-preview preview-banking">
+            <div class="preview-nav">
+              <span>CORE BANK</span>
+              <span>JAVA · SPRING</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-copy">
+                <span class="preview-headline light-headline">Banking<br />System</span>
+                <span class="preview-tiny">FULL-STACK JAVA &amp; MYSQL</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">02</span>
+            <div class="project-info">
+              <h3>BANKING APPLICATION</h3>
+              <p>JAVA · SPRING · MYSQL</p>
+            </div>
+            <span class="project-arrow">→</span>
+          </div>
+        </a>
+
+        <!-- Project 03 -->
+        <a href="https://sivakgorcery.zohocreatorportal.in" target="_blank" rel="noreferrer" class="project-card">
+          <div class="project-preview preview-zoho">
+            <div class="preview-nav">
+              <span>ZOHO CREATOR</span>
+              <span>DELUGE</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-copy">
+                <span class="preview-headline light-headline">Grocery<br />Management</span>
+                <span class="preview-tiny">LOW-CODE WORKFLOW APP</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">03</span>
+            <div class="project-info">
+              <h3>ZOHO CREATOR PROJECT</h3>
+              <p>ZOHO CREATOR · DELUGE</p>
+            </div>
+            <span class="project-arrow">→</span>
+          </div>
+        </a>
+
+        <!-- Project 04 -->
+        <a href="https://siva7112k5.github.io/my_potfolio" target="_blank" rel="noreferrer" class="project-card">
+          <div class="project-preview preview-portfolio">
+            <div class="preview-nav">
+              <span>SIVA K</span>
+              <span>DARK MODE</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-copy">
+                <span class="preview-headline light-headline">Personal<br />Portfolio</span>
+                <span class="preview-tiny">HTML · CSS · JAVASCRIPT</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">04</span>
+            <div class="project-info">
+              <h3>PERSONAL PORTFOLIO</h3>
+              <p>HTML · CSS · JAVASCRIPT</p>
+            </div>
+            <span class="project-arrow">→</span>
+          </div>
+        </a>
+
+        <!-- Project 05 -->
+        <a href="https://college-complaint.vercel.app/" target="_blank" rel="noreferrer" class="project-card">
+          <div class="project-preview preview-complaint">
+            <div class="preview-nav">
+              <span>CAMPUS</span>
+              <span>REACT · NODE.JS</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-copy">
+                <span class="preview-headline light-headline">College<br />Complaint</span>
+                <span class="preview-tiny">INTELLIGENT PORTAL</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">05</span>
+            <div class="project-info">
+              <h3>COLLEGE COMPLAINT</h3>
+              <p>REACT · NODE.JS</p>
+            </div>
+            <span class="project-arrow">→</span>
+          </div>
+        </a>
+
+        <!-- Project 06 -->
+        <a href="#portfolio" class="project-card">
+          <div class="project-preview preview-tasks">
+            <div class="preview-nav">
+              <span>PRODUCTIVITY</span>
+              <span>CLEAN UI</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-copy">
+                <span class="preview-headline light-headline">Task<br />Manager</span>
+                <span class="preview-tiny">FULL-STACK PRODUCTIVITY</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta">
+            <span class="project-num">06</span>
+            <div class="project-info">
+              <h3>TASK MANAGER</h3>
+              <p>HTML · CSS · JS</p>
+            </div>
+            <span class="project-arrow">→</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- SECTION 3: EDUCATION & SKILLS | MY SERVICES | QUOTE -->
+    <section class="credentials-section" id="about">
+      <!-- Column 1: Education & Skills -->
+      <div class="cred-col">
+        <h2 class="section-title">EDUCATION &amp; SKILLS</h2>
+
+        <div class="edu-block">
+          <h3 class="sub-label">EDUCATION &amp; CERTIFICATIONS</h3>
+          <div class="edu-item">
+            <div class="edu-row">
+              <strong>B.Sc. Computer Science</strong>
+              <span class="edu-year">2023 - 2026</span>
+            </div>
+            <p>S.T. Hindu College, Nagercoil</p>
+          </div>
+          <div class="edu-item">
+            <div class="edu-row">
+              <strong>Diploma in Full Stack Java Development</strong>
+              <span class="edu-year">Certified</span>
+            </div>
+            <p>Core Java, Spring Boot &amp; MySQL</p>
+          </div>
+          <div class="edu-item">
+            <div class="edu-row">
+              <strong>Zoho Creator Specialist</strong>
+              <span class="edu-year">Certified</span>
+            </div>
+            <p>Low-Code Business Applications &amp; Deluge</p>
+          </div>
+        </div>
+
+        <div class="skills-block">
+          <h3 class="sub-label">TECH STACK</h3>
+          <div class="skills-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JAVASCRIPT</span>
+            <span>PYTHON</span>
+            <span>FLASK</span>
+            <span>SQLALCHEMY</span>
+            <span>JAVA</span>
+            <span>SPRING BOOT</span>
+            <span>REACT</span>
+            <span>NODE.JS</span>
+            <span>ZOHO CREATOR</span>
+            <span>FIGMA</span>
+            <span>GITHUB</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2: My Services -->
+      <div class="cred-col process-col" id="service">
+        <h2 class="section-title">MY SERVICES</h2>
+
+        <ol class="process-list">
+          <li class="process-item">
+            <span class="step-num">01</span>
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14" />
+              </svg>
+            </span>
+            <div class="step-text">
+              <h4>WEB DEVELOPMENT</h4>
+              <p>Full-stack web apps using Flask, Python, SQLAlchemy, HTML5, CSS3, and JavaScript with modern UI/UX.</p>
+            </div>
+          </li>
+
+          <li class="process-item">
+            <span class="step-num">02</span>
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <path d="M9 9h6v6H9z" />
+              </svg>
+            </span>
+            <div class="step-text">
+              <h4>JAVA DEVELOPMENT</h4>
+              <p>Certified Full Stack Java Developer building robust backend systems with Core Java, Spring Boot, and MySQL.</p>
+            </div>
+          </li>
+
+          <li class="process-item">
+            <span class="step-num">03</span>
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                <ellipse cx="12" cy="5" rx="8" ry="3" />
+                <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+                <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+              </svg>
+            </span>
+            <div class="step-text">
+              <h4>ZOHO CREATOR</h4>
+              <p>Low-code custom business applications, automated workflows, and integrated solutions in Deluge.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Column 3: Quote Card -->
+      <aside class="quote-card">
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <blockquote>
+          Combining creativity with full-stack engineering—from multi-vendor
+          Flask marketplaces like Triowise to enterprise Java and Zoho Creator
+          solutions.
+        </blockquote>
+        <div class="quote-signature">Siva K</div>
+        <div class="quote-footer">
+          <p>LET'S CREATE<br />SOMETHING GREAT<br />TOGETHER.</p>
+          <span class="sparkle" aria-hidden="true">✦</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- SECTION 4: CONTACT ME -->
+    <footer class="contact-section" id="contact">
+      <div class="contact-left">
+        <h2 class="contact-title">
+          LET'S WORK<br />TOGETHER
+          <span class="sparkle" aria-hidden="true">✦</span>
+        </h2>
+        <p class="contact-copy">
+          If you want to work together or have any question, feel free to
+          contact me.
+        </p>
+        <div class="social-row">
+          <a href="https://github.com/Siva7112k5?tab=repositories" target="_blank" rel="noreferrer" class="contact-cta">
+            <span class="cta-circle" aria-hidden="true">→</span>
+            <span>GITHUB</span>
+          </a>
+          <a href="https://www.linkedin.com/in/siva-k-071107112k5" target="_blank" rel="noreferrer" class="contact-cta">
+            <span class="cta-circle" aria-hidden="true">→</span>
+            <span>LINKEDIN</span>
+          </a>
+          <a href="https://www.instagram.com/sivaz_offcl/" target="_blank" rel="noreferrer" class="contact-cta">
+            <span class="cta-circle" aria-hidden="true">→</span>
+            <span>INSTAGRAM</span>
+          </a>
+        </div>
+      </div>
+
+      <ul class="contact-list">
+        <li>
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+          </span>
+          <a href="mailto:ksivakannan2005@gmail.com">ksivakannan2005@gmail.com</a>
+        </li>
+        <li>
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z" />
+            </svg>
+          </span>
+          <a href="tel:+919043345140">+91 90433 45140</a>
+        </li>
+        <li>
+          <span class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z" />
+              <circle cx="12" cy="11" r="2.2" />
+            </svg>
+          </span>
+          <span>Thovalai, Kanyakumari, Tamilnadu - 629302</span>
+        </li>
+      </ul>
+
+      <div class="contact-mockup" aria-hidden="true">
+        <div class="laptop-screen">
+          <div class="laptop-text">
+            <span>TRIOWISE</span>
+            <span>FULL STACK</span>
+            <span>JAVA &amp;</span>
+            <span>ZOHO CREATOR</span>
+          </div>
+          <div class="laptop-accent"></div>
+        </div>
+        <div class="laptop-base"></div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
